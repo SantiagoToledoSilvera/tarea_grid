@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera maquetacion</title>
+    <style>
+
+        .container {
+            display: grid;
+            background-color: white;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-areas: "bloque1 bloque2 bloque3";
+            gap: 15px;
+            width: 600px;
+            margin: 50px auto;
+        }
+
+        .caja {
+            height: 250px;
+        }
+
+
+        .caja1 {
+            grid-area: bloque1;
+            background-color: orangered;
+        }
+
+        .caja2 {
+            grid-area: bloque2;
+            background-color: teal;
+        }
+
+        .caja3 {
+            grid-area: bloque3;
+            background-color: rgb(71, 0, 35);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="caja caja1"></div>
+        <div class="caja caja2"></div>
+        <div class="caja caja3"></div>
+    </div>
+</body>
+</html>

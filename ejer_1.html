@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill html y css.</title>
+    <style>
+
+        * {
+            padding: 0.5em;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: darkblue;
+            height: 200vh;
+        }
+
+        div {
+            width: 50%;
+        }
+
+        .sticky { 
+            background-color: blanchedalmond;
+            border: 1px, solid lightblue;
+        }
+        .static { 
+            background-color: white;
+            border: 1px, solid lightblue;
+        }
+
+        .sticky { position: sticky; top: 0px; z-index: 100;}
+        .static { position: static;}
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="sticky">Pegajoso</div>
+        <div class="static">Estatico</div>
+        <div class="static">Estatico</div>
+        <div class="static">Estatico</div>
+        <div class="static">Estatico</div>
+    </div>
+</body>
+</html>

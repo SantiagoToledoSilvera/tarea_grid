@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera maquetacion</title>
+    <style>
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 100px 100px 100px;
+            grid-template-areas:
+                "a b c"
+                "d b e"
+                "d f e";
+            gap: 15px;
+            width: 600px;
+            margin: 50px auto;
+        }
+
+        .a {
+            grid-area: a;
+            background: orangered;
+        }
+
+        .b {
+            grid-area: b;
+            background: orangered;
+        }
+
+        .c {
+            grid-area: c;
+            background: orangered;
+        }
+
+        .d {
+            grid-area: d;
+            background: teal;
+        }
+
+        .e {
+            grid-area: e;
+            background: purple;
+        }
+
+        .f {
+            grid-area: f;
+            background: purple;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="a"></div>
+        <div class="b"></div>
+        <div class="c"></div>
+        <div class="d"></div>
+        <div class="e"></div>
+        <div class="f"></div>
+    </div>
+</body>
+</html>
